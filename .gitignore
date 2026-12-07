@@ -1,0 +1,48 @@
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+
+# PHP and Laravel
+/vendor
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache
+_ide_helper.php
+/auth.json
+
+# Node.js
+/node_modules
+/public/build
+
+# Laravel generated files
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+
+# IDE configuration
+/.idea
+/.nova
+/.vscode
+/.zed
+/.cursor
+/.codex
+
+# Local development
+Homestead.json
+Homestead.yaml
+
+# Optional local editor files
+*.swp
+*.swo
